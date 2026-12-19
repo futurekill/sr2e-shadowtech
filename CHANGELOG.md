@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.1 — 2026-12-19
+
+- Verified on Foundry v14 (14.369): every compendium entry loads there. Foundry v13 still works. No content
+  changes.
+
 ## 0.10.0 — 2026-11-20
 
 Requires sr2e 0.161.0 (the Reflex Recorder's rules).

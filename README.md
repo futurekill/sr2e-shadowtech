@@ -1,6 +1,6 @@
 # Shadowrun 2E: Shadowtech
 
-A Foundry VTT V13 module bringing *Shadowtech* (FASA 7110) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). Bioware, expanded cyberware, gene-tech, microbiologicals, drugs and toxins, and industrial chemistry.
+A Foundry VTT module bringing *Shadowtech* (FASA 7110) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). Bioware, expanded cyberware, gene-tech, microbiologicals, drugs and toxins, and industrial chemistry.
 
 ## Contents
 
@@ -21,7 +21,7 @@ A Foundry VTT V13 module bringing *Shadowtech* (FASA 7110) to the [Shadowrun 2nd
 
 ## Requirements
 
-- Foundry VTT V13
+- Foundry VTT V13 or V14
 - The `sr2e` system, version 0.100.0 or later
 
 ## Installation
